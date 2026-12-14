@@ -79,6 +79,8 @@ shell's older DSH pin is preserved; its profiles do not load the modern suite.
 
 ## Licence
 
+See [NOTICE.md](NOTICE.md) for the scope of the root licence and third-party notices.
+
 The root licence is MIT. Individual components retain their own licences: the
 Rust app, agent and activation library are Apache-2.0; voice client libraries
 and seven plugins are MIT; the Bot and bridge plugins are Apache-2.0. Component
